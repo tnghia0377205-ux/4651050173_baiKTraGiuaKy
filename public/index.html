@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realtime Chat App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-screen" class="screen active">
+        <div class="login-box">
+            <h2>Tham gia Chat</h2>
+            <input type="text" id="username-input" placeholder="Nhập tên của bạn..." autocomplete="off">
+            <button id="join-btn">Vào phòng</button>
+        </div>
+    </div>
+
+    <div id="chat-screen" class="screen">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h3>Đang online</h3>
+                <span id="my-name-display"></span>
+            </div>
+            <ul id="user-list">
+                </ul>
+        </div>
+        
+        <div class="chat-area">
+            <div class="chat-header" id="chat-header">
+                <h3 id="current-chat-name">Chọn một người để bắt đầu chat</h3>
+            </div>
+            
+            <div class="messages" id="messages-container">
+                <div class="empty-state">Hãy chọn một user từ danh sách bên trái để nhắn tin riêng.</div>
+            </div>
+            
+            <div class="input-area" id="input-area" style="display: none;">
+                <input type="text" id="message-input" placeholder="Nhập tin nhắn..." autocomplete="off" disabled>
+                <button id="send-btn" disabled>Gửi</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

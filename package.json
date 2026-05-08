@@ -1,0 +1,21 @@
+{
+  "name": "advanced-realtime-chat",
+  "version": "1.0.0",
+  "description": "Professional realtime private chat app using Node.js Express and Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "socketio",
+    "chat",
+    "realtime",
+    "nodejs"
+  ],
+  "author": "Student Project",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
